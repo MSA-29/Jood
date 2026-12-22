@@ -3,5 +3,3 @@ openpyxl
 streamlit>=1.66
 plotly
 psycopg[binary]
-pyodbc
-sqlalchemy
